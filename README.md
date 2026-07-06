@@ -1,4 +1,4 @@
-Generates an image with Pepe in a grid.
+Generates an image with images in a grid.
 
 Command line arguments:
 -rows and -cols = dimensions of the grid,
